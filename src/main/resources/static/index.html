@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Preraak AI</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header>
+  <h1>Preraak AI</h1>
+  <p id="status">Checking backend connection...</p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Add Student</h2>
+    <form id="student-form">
+      <input type="text" id="name" placeholder="Full name" required />
+      <input type="email" id="email" placeholder="Email" required />
+      <input type="text" id="collegeName" placeholder="College name" />
+      <button type="submit">Add Student</button>
+    </form>
+    <p id="form-message"></p>
+  </section>
+
+  <section class="card">
+    <h2>Students</h2>
+    <table id="students-table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>College</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="students-body">
+        <!-- populated by app.js -->
+      </tbody>
+    </table>
+  </section>
+</main>
+
+<footer>
+  <p>Spring Boot backend + static frontend skeleton &middot; extend with the 19 Preraak AI features</p>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
